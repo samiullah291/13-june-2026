@@ -1,0 +1,23 @@
+.parent{
+    margin: 0 auto 0 auto;
+    width: 400px;
+    height: 400px;
+    background-color:aqua;
+    position: relative;
+    border-bottom-right-radius: 50%;
+    box-shadow: 10px 10px 100px gray;
+}
+.one{
+    background-color: yellow;
+    width: 200px;
+    height: 100px;
+    position: absolute;
+
+}
+.two{
+    background-color: red;
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    right: 0;
+}

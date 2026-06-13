@@ -1,0 +1,25 @@
+.parant{
+    background-color: red;
+    border: 2px solid gray;
+    border-radius: 20px;
+    width: 400px;
+    height: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+.parant>div{
+    color: black;
+    padding-left: 20px;
+}
+.child1{
+    position: relative;
+    right: 200px;
+}
+.child2{
+    width: 100px;
+    background-color: yellow;
+    position: relative;
+    top: 130px;
+    left: 200px;
+}

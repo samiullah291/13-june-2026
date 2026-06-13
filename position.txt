@@ -1,0 +1,10 @@
+position=>
+
+1. Static => default position
+2. Relative
+3. absolute
+4. fixed
+5. sticky
+
+position => absolute > move start from parent
+=> relative > move start from static position
